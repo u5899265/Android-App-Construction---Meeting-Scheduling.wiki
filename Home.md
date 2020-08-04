@@ -24,7 +24,10 @@ Multiple meetings are allowed to be scheduling at once.
 
 **Create New Meeting**              |  **Choose participants**
 :-------------------------:|:-------------------------:
-![create_new_meeting](uploads/386adad38c42c7b7bb188429ad45c54f/create_new_meeting.png)  |  ![participants](uploads/03964c2a452e4d5fa7716c586d2cbf4d/participants.png)
+![create new meeting](https://user-images.githubusercontent.com/44157061/89317275-7dbfad00-d6c0-11ea-9570-7252736cc695.png)  |  
+![participants](https://user-images.githubusercontent.com/44157061/89317346-9203aa00-d6c0-11ea-85b7-46da847faccf.png)
+
+
 
                          
  **Scheduling Multiple Meetings**            |  **Selected Timeslots will be marked as GREEN**
