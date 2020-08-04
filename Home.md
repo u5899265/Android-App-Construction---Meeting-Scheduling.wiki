@@ -31,18 +31,18 @@ Multiple meetings are allowed to be scheduling at once.
                          
  **Scheduling Multiple Meetings**            |  **Selected Timeslots will be marked as GREEN**
 :-------------------------:|:-------------------------:
-![scheduling1](uploads/72424581f747d6f08785519f03a9aec7/scheduling1.png)  |  ![scheduling2](uploads/eac44c49bd768a401aa7ae7785bd81e3/scheduling2.png)
+![scheduling1](https://user-images.githubusercontent.com/44157061/89317486-beb7c180-d6c0-11ea-8b9e-e22e2556a0b8.png)  |  ![scheduling2](https://user-images.githubusercontent.com/44157061/89317507-caa38380-d6c0-11ea-9db6-1b1827394ed5.png)
 
 
 
  **Confirm Meeting Time**      |  **Delete Meeting**
 :-------------------------:|:-------------------------:
-![confirm_meeting](uploads/32b02fccfefd2e4dc2c7d784e8264609/confirm_meeting.png)  |   ![delete_meeting](uploads/fba6c92c021220d149952df5cc8103c4/delete_meeting.jpg)
+![confirm meeting](https://user-images.githubusercontent.com/44157061/89317545-d7c07280-d6c0-11ea-89b7-030a47e69f85.png)  |   ![delete meeting](https://user-images.githubusercontent.com/44157061/89317577-e6a72500-d6c0-11ea-8e28-065526ed4a3e.jpg)
 
 
 
 ## Flowchart
-![FlowChart](uploads/6c44bdb1f3163454097829fb24231534/FlowChart.png)
+![FlowChart](https://user-images.githubusercontent.com/44157061/89317605-f0c92380-d6c0-11ea-91ae-3affbe5c94dd.png)
 ## Content Setting
 - Meeting duration: int (minutes);
 - Date: Datetime (Starting_time);
