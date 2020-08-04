@@ -24,8 +24,7 @@ Multiple meetings are allowed to be scheduling at once.
 
 **Create New Meeting**              |  **Choose participants**
 :-------------------------:|:-------------------------:
-![create new meeting](https://user-images.githubusercontent.com/44157061/89317275-7dbfad00-d6c0-11ea-9570-7252736cc695.png)  |  
-![participants](https://user-images.githubusercontent.com/44157061/89317346-9203aa00-d6c0-11ea-85b7-46da847faccf.png)
+![create new meeting](https://user-images.githubusercontent.com/44157061/89317275-7dbfad00-d6c0-11ea-9570-7252736cc695.png)  | ![participants](https://user-images.githubusercontent.com/44157061/89317346-9203aa00-d6c0-11ea-85b7-46da847faccf.png)
 
 
 
